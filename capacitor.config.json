@@ -1,0 +1,12 @@
+{
+  "appId": "in.suryaenclave.app",
+  "appName": "Surya Enclave",
+  "webDir": "www",
+  "server": {
+    "url": "https://surya-enclave.in/app/index.html",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#071426"
+  }
+}
